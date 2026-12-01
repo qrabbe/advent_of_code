@@ -7,3 +7,5 @@
 
 # Puzzle inputs belong to Advent of Code and must not be committed
 *.txt
+
+node_modules/
