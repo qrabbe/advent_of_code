@@ -1,6 +1,5 @@
+import { solve as SolveDay05Part1 } from "./01"
+
 export function solve(lines: string[], isExample: boolean = false) {
-	let total = 0
-	for (const line of lines) {
-	}
-	return total
+	return SolveDay05Part1(lines, isExample, Number.MAX_VALUE, 9999)
 }
